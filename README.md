@@ -102,3 +102,9 @@ git push -u origin main
 ```
 
 If `git push` returns `Repository not found`, confirm the repository exists under the signed-in GitHub account (`googlepriya`), check `git remote -v`, and clear stale Windows Credential Manager entries for `git:https://github.com` if needed.
+## Switching From JDK 1.8 (Java 8) to JDK 25
+
+1. **Windows Environment Variables:** Update `JAVA_HOME` to `C:\Program Files\Java\jdk-25` and ensure `%JAVA_HOME%\bin` precedes any Java 8 path in `Path`. Reopen PowerShell and verify with `java -version` and `mvn -v`.
+2. **Eclipse Installed JREs:** Go to **Window -> Preferences -> Java -> Installed JREs**, add `C:\Program Files\Java\jdk-25` as a **Standard VM**, and select it under **Project -> Properties -> Java Build Path -> Libraries**.
+3. **Eclipse Compiler Level:** Under **Project -> Properties -> Java Compiler**, match the compliance level to **25**.
+4. **Maven (`pom.xml`):** Use `<maven.compiler.release>25</maven.compiler.release>` and `<release>25</release>` in `maven-compiler-plugin` instead of `1.8`, then run **Alt+F5** (**Maven -> Update Project...**) and `mvn -e clean test`.
