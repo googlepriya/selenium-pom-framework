@@ -12,6 +12,9 @@ public class LoginPage {
     private final By flashMessage  = By.id("flash");
 
     public LoginPage(WebDriver driver) {
+        if (driver == null) {
+            throw new IllegalStateException("WebDriver is null when creating LoginPage. Check @BeforeMethod(alwaysRun = true) in BaseTest.");
+        }
         this.driver = driver;
     }
 

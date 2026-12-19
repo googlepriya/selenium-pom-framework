@@ -7,20 +7,30 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
 public class BaseTest {
-    protected WebDriver driver;
+    private static final ThreadLocal<WebDriver> DRIVER = new ThreadLocal<>();
 
-    @BeforeMethod
+    protected WebDriver getDriver() {
+        return DRIVER.get();
+    }
+
+    @BeforeMethod(alwaysRun = true)
     public void setUp() {
-        this.driver = new ChromeDriver();
-        driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-        driver.get("https://the-internet.herokuapp.com/login");
+        WebDriver webDriver = new ChromeDriver();
+        webDriver.manage().window().maximize();
+        webDriver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        webDriver.get("https://the-internet.herokuapp.com/login");
+        DRIVER.set(webDriver);
     }
 
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
-        if (driver != null) {
-            driver.quit();
+        WebDriver webDriver = DRIVER.get();
+        try {
+            if (webDriver != null) {
+                webDriver.quit();
+            }
+        } finally {
+            DRIVER.remove();
         }
     }
 }
