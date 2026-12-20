@@ -1,7 +1,9 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Selenium POM Suite">
+<suite name="Selenium POM Suite" parallel="tests" thread-count="2" data-provider-thread-count="2">
+
     <!-- Runs BOTH LoginTest and AccountTest methods tagged "smoke" -->
-    <test name="Smoke Across Classes">
+    <test name="Smoke Across Classes" parallel="methods" thread-count="2">
+        <parameter name="dataProfile" value="smoke"/>
         <groups>
             <run>
                 <include name="smoke"/>
@@ -14,7 +16,8 @@
     </test>
 
     <!-- Runs "regression" across both classes, skipping "wip" -->
-    <test name="Regression Excluding WIP">
+    <test name="Regression Excluding WIP" parallel="methods" thread-count="2">
+        <parameter name="dataProfile" value="smoke,regression"/>
         <groups>
             <run>
                 <include name="regression"/>
@@ -26,4 +29,5 @@
             <class name="com.automation.tests.AccountTest"/>
         </classes>
     </test>
+
 </suite>

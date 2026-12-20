@@ -1,55 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+<testng-results ignored="3" total="8" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-19T17:37:32 IST" name="selenium-pom-framework by groups" finished-at="2026-12-19T17:37:43 IST" duration-ms="10709">
+  <suite started-at="2026-12-19T18:14:47 IST" name="Selenium POM Suite" finished-at="2026-12-19T18:15:08 IST" duration-ms="20517">
     <groups>
       <group name="regression">
-        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
-        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
+        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@6973b51b]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
+        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@39529185]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
+        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@35cabb2a]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
+        <method signature="LoginTest.invalidPasswordShowsErrorBanner()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" name="invalidPasswordShowsErrorBanner" class="com.automation.tests.LoginTest"/>
+        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
       </group> <!-- regression -->
       <group name="smoke">
-        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
-        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
+        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@6973b51b]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
+        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@39529185]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
+        <method signature="AccountTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@35cabb2a]" name="validLoginShowsSuccessBanner" class="com.automation.tests.AccountTest"/>
+        <method signature="LoginTest.validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" name="validLoginShowsSuccessBanner" class="com.automation.tests.LoginTest"/>
       </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-19T17:37:32 IST" name="GRP-smoke" finished-at="2026-12-19T17:37:43 IST" duration-ms="10709">
+    <test started-at="2026-12-19T18:14:47 IST" name="Smoke Across Classes" finished-at="2026-12-19T18:15:03 IST" duration-ms="15282">
       <class name="com.automation.tests.AccountTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" started-at="2026-12-19T17:37:32 IST" name="setUp" finished-at="2026-12-19T17:37:36 IST" duration-ms="4475" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AccountTest@6973b51b]" started-at="2026-12-19T18:14:47 IST" name="setUp" finished-at="2026-12-19T18:14:56 IST" duration-ms="8902" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" started-at="2026-12-19T17:37:36 IST" name="initPages" finished-at="2026-12-19T17:37:36 IST" duration-ms="7" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initPages -->
-        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" started-at="2026-12-19T17:37:36 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T17:37:37 IST" duration-ms="1047" status="PASS">
+        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@6973b51b]" started-at="2026-12-19T18:14:56 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T18:15:01 IST" duration-ms="4576" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLoginShowsSuccessBanner -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AccountTest@72f926e6]" started-at="2026-12-19T17:37:37 IST" name="tearDown" finished-at="2026-12-19T17:37:38 IST" duration-ms="289" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AccountTest@6973b51b]" started-at="2026-12-19T18:15:01 IST" name="tearDown" finished-at="2026-12-19T18:15:03 IST" duration-ms="1717" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.automation.tests.AccountTest -->
       <class name="com.automation.tests.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" started-at="2026-12-19T17:37:38 IST" name="setUp" finished-at="2026-12-19T17:37:41 IST" duration-ms="3688" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.LoginTest@39529185]" started-at="2026-12-19T18:14:47 IST" name="setUp" finished-at="2026-12-19T18:14:56 IST" duration-ms="8971" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" started-at="2026-12-19T17:37:41 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T17:37:42 IST" duration-ms="865" status="PASS">
+        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@39529185]" started-at="2026-12-19T18:14:56 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T18:15:01 IST" duration-ms="4359" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLoginShowsSuccessBanner -->
-        <test-method is-config="true" signature="initPages()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" started-at="2026-12-19T17:37:41 IST" name="initPages" finished-at="2026-12-19T17:37:41 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initPages -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@8dbdac1]" started-at="2026-12-19T17:37:42 IST" name="tearDown" finished-at="2026-12-19T17:37:43 IST" duration-ms="287" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@39529185]" started-at="2026-12-19T18:15:01 IST" name="tearDown" finished-at="2026-12-19T18:15:02 IST" duration-ms="1331" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.automation.tests.LoginTest -->
-    </test> <!-- GRP-smoke -->
-  </suite> <!-- selenium-pom-framework by groups -->
+    </test> <!-- Smoke Across Classes -->
+    <test started-at="2026-12-19T18:14:47 IST" name="Regression Excluding WIP" finished-at="2026-12-19T18:15:08 IST" duration-ms="20517">
+      <class name="com.automation.tests.AccountTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AccountTest@35cabb2a]" started-at="2026-12-19T18:15:02 IST" name="setUp" finished-at="2026-12-19T18:15:07 IST" duration-ms="4568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.AccountTest@35cabb2a]" started-at="2026-12-19T18:15:07 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T18:15:08 IST" duration-ms="878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginShowsSuccessBanner -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AccountTest@35cabb2a]" started-at="2026-12-19T18:15:08 IST" name="tearDown" finished-at="2026-12-19T18:15:08 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.AccountTest -->
+      <class name="com.automation.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:14:47 IST" name="setUp" finished-at="2026-12-19T18:14:56 IST" duration-ms="8197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:14:47 IST" name="setUp" finished-at="2026-12-19T18:14:56 IST" duration-ms="8671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidPasswordShowsErrorBanner()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:14:56 IST" name="invalidPasswordShowsErrorBanner" finished-at="2026-12-19T18:15:01 IST" duration-ms="5383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPasswordShowsErrorBanner -->
+        <test-method signature="validLoginShowsSuccessBanner()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:14:56 IST" name="validLoginShowsSuccessBanner" finished-at="2026-12-19T18:15:01 IST" duration-ms="4983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginShowsSuccessBanner -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:15:01 IST" name="tearDown" finished-at="2026-12-19T18:15:02 IST" duration-ms="1106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@3a93b025]" started-at="2026-12-19T18:15:01 IST" name="tearDown" finished-at="2026-12-19T18:15:02 IST" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.LoginTest -->
+    </test> <!-- Regression Excluding WIP -->
+  </suite> <!-- Selenium POM Suite -->
 </testng-results>

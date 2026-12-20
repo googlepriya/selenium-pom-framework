@@ -8,9 +8,19 @@ import org.testng.annotations.BeforeMethod;
 
 public class BaseTest {
     private static final ThreadLocal<WebDriver> DRIVER = new ThreadLocal<>();
+    private static final ThreadLocal<String> TEST_NAME = new ThreadLocal<>();
 
     protected WebDriver getDriver() {
         return DRIVER.get();
+    }
+    protected String currentTestName() {
+        String name = TEST_NAME.get();
+        return name != null ? name : "unknown";
+    }
+
+    protected String driverRef() {
+        WebDriver d = DRIVER.get();
+        return d != null ? Integer.toHexString(System.identityHashCode(d)) : "null";
     }
 
     @BeforeMethod(alwaysRun = true)
